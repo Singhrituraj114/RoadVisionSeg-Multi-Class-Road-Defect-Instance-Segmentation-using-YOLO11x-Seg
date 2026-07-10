@@ -1,0 +1,62 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# === Virtual Environments ===
+venv/
+.venv/
+env/
+ENV/
+
+# === Jupyter ===
+.ipynb_checkpoints/
+
+# === Model Weights & Checkpoints ===
+weights/*.pt
+weights/*.onnx
+weights/*.engine
+*.pt
+*.onnx
+*.engine
+!weights/README.md
+
+# === Datasets ===
+data/
+datasets/
+*.zip
+*.tar.gz
+
+# === Training / Inference Outputs ===
+runs/
+results/*.csv
+results/*.png
+results/*.jpg
+!results/README.md
+
+# === Logs ===
+*.log
+logs/
+
+# === Environment / Secrets ===
+.env
+*.pem
+
+# === OS / Editor ===
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# === Claude Code local settings ===
+.claude/
+
+# === Streamlit ===
+.streamlit/secrets.toml
